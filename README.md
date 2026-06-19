@@ -189,4 +189,5 @@ The repository ships with synthetic data that covers five IT support categories:
 
 MIT
 #   r a g - s u p p o r t - a s s i s t a n t  
+ #   r a g - s u p p o r t - a s s i s t a n t  
  
